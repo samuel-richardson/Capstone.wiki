@@ -1,4 +1,5 @@
 # Capstone Wiki
+Sam Richardson, Brandon Duffy, Fatima Omerovic
 ## Capstone Topic Ideas
 * [[Phishing]]
 * [[Adversary Emulation]]
