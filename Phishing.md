@@ -2,11 +2,11 @@
 
 ## Problem Statement
 
-	Phishing attacks are one prevalent tactic to gain access to unauthorized systems or information. This poses a significant risk to businesses and educational institutions. Despite increased awareness and training, many individuals are still susceptible to phishing attacks that lead to data breaches, financial losses, and compromised information. In the UK, “56% of businesses and 62% of charities that reported having had breaches or attacks in the past 12 months, felt phishing attacks were the most disruptive types of attack that organisations face.”(ICO).
+Phishing attacks are one prevalent tactic to gain access to unauthorized systems or information. This poses a significant risk to businesses and educational institutions. Despite increased awareness and training, many individuals are still susceptible to phishing attacks that lead to data breaches, financial losses, and compromised information. In the UK, “56% of businesses and 62% of charities that reported having had breaches or attacks in the past 12 months, felt phishing attacks were the most disruptive types of attack that organisations face.”(ICO).
 
 ## Proposed Solution
 
-	The proposed solution is a targeted phishing simulation that is designed to help organizations/educational institutions to evaluate how protected they are from attacks. This will begin with contacting clients to assess their infrastructure and get permission to proceed. We will craft an email specific to the clients infrastructure and capture data from user interactions and input. We will collect and analyze the data, without capturing sensitive information like passwords and present the statistics to the clients, helping with vulnerabilities. 
+The proposed solution is a targeted phishing simulation that is designed to help organizations/educational institutions to evaluate how protected they are from attacks. This will begin with contacting clients to assess their infrastructure and get permission to proceed. We will craft an email specific to the clients infrastructure and capture data from user interactions and input. We will collect and analyze the data, without capturing sensitive information like passwords and present the statistics to the clients, helping with vulnerabilities. 
 
 ## Scope
 
