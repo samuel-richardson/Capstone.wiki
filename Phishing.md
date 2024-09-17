@@ -1,8 +1,8 @@
 # Project \- 1 Phishing
 
 ## Problem Statement
+Phishing attacks are one prevalent tactic to gain access to unauthorized systems or information. This poses a significant risk to businesses and educational institutions. Despite increased awareness and training, many individuals are still susceptible to phishing attacks that lead to data breaches, financial losses, and compromised information. There is a distinct lack of affordable resources and training to help prevent against phishing attacks. In the UK, “56% of businesses and 62% of charities that reported having had breaches or attacks in the past 12 months, felt phishing attacks were the most disruptive types of attack that organisations face.”(ICO)
 
-Phishing attacks are one prevalent tactic to gain access to unauthorized systems or information. This poses a significant risk to businesses and educational institutions. Despite increased awareness and training, many individuals are still susceptible to phishing attacks that lead to data breaches, financial losses, and compromised information. In the UK, “56% of businesses and 62% of charities that reported having had breaches or attacks in the past 12 months, felt phishing attacks were the most disruptive types of attack that organisations face.”(ICO).
 
 ## Proposed Solution
 
