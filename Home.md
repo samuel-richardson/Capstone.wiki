@@ -5,3 +5,5 @@ Sam Richardson, Brandon Duffy, Fatima Omerovic
 * [[Adversary Emulation]]
 ## Literature Review
 * [[Phishing - Literature Review]]
+## Methodology
+* [[Methodology]]
