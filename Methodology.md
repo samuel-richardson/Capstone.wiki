@@ -1,6 +1,8 @@
 # Methodology For Phishing Simulation and Analysis
 
 ## Build a phishing simulation platform.
+1. Purchase and configure domains.
+2. Configure an smtp server for the domain.
 
 ## Meet with clients to discuss deliverables and environment.
 
