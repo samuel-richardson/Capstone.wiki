@@ -1,1 +1,7 @@
-# Progress Report 1
+# Progress Report 1 
+
+* Clients: We have 1 client onboarded and scheduled a meeting with another potential client. Additionally, we reached out to a local high school and have responded with them currently conducting a phishing simulation this semester. However, they expressed interest in collaborating in the spring or attempting to facilite connections with other school districts.
+
+* Configurations: Playing around with AWS, we have configuration an AWS organization with IAM for testing, but nothing is implemented and set in stone. 
+
+* Domains: Research domains that would match client names, currently available and reasonably priced. This is to give us an idea of what the expect. 
