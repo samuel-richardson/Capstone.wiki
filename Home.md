@@ -9,3 +9,4 @@ Sam Richardson, Brandon Duffy, Fatima Omerovic
 * [[Methodology]]
 ## Progress Reports
 * [[Progress Report 1]]
+* [[Progress Report 2]]
