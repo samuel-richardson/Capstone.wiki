@@ -1,1 +1,1 @@
-Hello World
+* Investigated the SPF, DKIM, and DMARC clients' records to identify vulnerabilities that would allow for email spoofing. Although the clients have some light and default implementation of these security features, it may still be possible to spoof emails on one of our clients. In contrast, the other has more rigorous security measures that may be harder to bypass.
