@@ -1,7 +1,14 @@
 # Methodology For Phishing Simulation and Analysis
 
 ## Build a phishing simulation platform.
-1. Purchase and configure domains.
+1. Create an Oracle Cloud Account.
+2. Use identity management to configure logins for user account access to OCI and Networking.
+3. Deploy a Ubuntu 24.04 micro1 OCI instance with amd64.
+4. Obtain a reserved IP address from Oracle.
+5. Modify the Ubuntu 24.04 instance to use the reserved IP. A reserved IP is needed for consistency and DNS records.
+6. Download and configure gophish to run as a systemd process on the Ubuntu machine.
+
+Purchase and configure domains.
 2. Configure an smtp server for the domain.
 
 ## Meet with clients to discuss deliverables and environment.
