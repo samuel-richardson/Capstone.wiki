@@ -7,9 +7,16 @@
 4. Obtain a reserved IP address from Oracle.
 5. Modify the Ubuntu 24.04 instance to use the reserved IP. A reserved IP is needed for consistency and DNS records.
 6. Download and configure gophish to run as a systemd process on the Ubuntu machine.
+7. Setup a postfix SMTPS email server.
+8. Create scripts for sending templated and ai generated emails.
 
-Purchase and configure domains.
-2. Configure an smtp server for the domain.
+### Further details on postfix SMTPS
+Here, more details on configuring the SMTPS server will be provided. SMTPS is used because most VPS providers block outbound port 25 at the ISP level while still allowing 465 and 587 for tls and starttls implementations. A PTR record is also required by can be requested and is used by many email providers such as google for verifying emails. Otherwise they will be dropped.
+1. Obtain a domain name similar to clients.
+2. Configure dns records for an email server on the domain.
+3. Configure postfix smtps server, which only accepts smtps requests from local networks.
+4. Request PTR record for IP and DNS from Oracle Cloud for verification.
+5. Test email sending with custom SMTPS server.
 
 ## Meet with clients to discuss deliverables and environment.
 1. Establish objectives and client expectations
