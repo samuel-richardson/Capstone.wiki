@@ -35,7 +35,11 @@ The SQL database will serve as a logging and storage solution for data collected
 2. Gather information regarding client's environment and security posture
 
 ## Craft phishing materials based on information gathered from clients and other sources
-1. Conduct research for realistic phishing emails and use processes client's company uses
+Information about the client and the tools they use will be acquired primarily from public resources, along with any critical information supplemented by the client.
+1. Gather information on the clients and employees from OSINT, such as investigating LinkedIn.
+2. Supplement open-source information with other details from clients.
+3. Use Gophish and custom tools to template emails.
+4. Use AI to generate target emails.
 
 ## Conduct phishing simulations
 1. Launch simulated phishing attacks 
