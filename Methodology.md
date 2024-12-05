@@ -30,24 +30,24 @@ The SQL database will serve as a logging and storage solution for data collected
 4. Test web components with simulated data.
 5. Use the data stored in the DB for analytics to aid training.
 
-## Meet with clients to discuss deliverables and environment.
-1. Establish objectives and client expectations
-2. Gather information regarding client's environment and security posture
+## Reached out and met with clients to discuss deliverables and environment.
+1. Established objectives and client expectations
+2. Gathered information regarding client's environment and security posture
 
 ## Craft phishing materials based on information gathered from clients and other sources
 Information about the client and the tools they use will be acquired primarily from public resources, along with any critical information supplemented by the client.
-1. Gather information on the clients and employees from OSINT, such as investigating LinkedIn.
+1. Gather information on the clients and employees from OSINT, such as investigating LinkedIn and other forms of social media.
 2. Supplement open-source information with other details from clients.
 3. Use Gophish and custom tools to template emails.
 4. Use AI to generate target emails.
 
 ## Conduct phishing simulations
-1. Launch simulated phishing attacks 
-2. Monitor user interaction and collect data
+1. When the infrastructure is done, employee emails have been retrieved, OSINT has been completed and the emails have been crafted, we will launch the simulated phishing attacks.
+2. Monitor and capture user interactions, such as clicks and responses to links within the phishing emails, but to make it clear we are not collecting sensitive information like login credentials. Our aim is purely to understand how people respond to phishing attempts. We are also not releasing names of those who clicked the email to prevent embarrassment and any other negative emotion.
 
 ## Analyze data gathered from simulations to formulate training material and recommendations.
-1. See how effective different phishing attacks are and compare
-2. Generate a visual for client 
+1. Effectively categorize AI vs hand-crafted emails and the success rates of input. 
+2. We will be taking the data we collected and turn them into graphs and other visuals for our clients to digest the information easily. We are looking to do a video explaining email headers and what to look for when analyzing suspicious emails. We are aiming to make these very engaging videos to make sure they grasp the information. We are going to make recommendations based off of our results and the client's environment. 
 
 ## Meet with the client to present training materials and recommendations.
-1. Create meeting with client and present data and recommendations to increase security
+1. After our simulation and when data collection has stopped, we will reach out to the client and schedule a follow up meeting to present our findings along with the training we create. 
