@@ -1,7 +1,7 @@
 # Methodology For Phishing Simulation and Analysis
 
 ## Build a phishing simulation platform.
-The backbone of the phishing simulation is the infrastructure it is built on. Oracle Cloud was chosen to host public infrastructure due to its generous free tier of resources. A VPS like an OCI is also important since features such as reserved IPs and PTR records are more accessible than self-hosting and working with a retail ISP. This infrastructure will provide logging, sending, and web hosting for the phasing simulation. Each client will use separate nodes to separate data and distribute resources.
+The backbone of the phishing simulation is the infrastructure it is built on. Oracle Cloud was chosen to host public infrastructure due to its generous free tier of resources. A VPS like an OCI is also important since features such as reserved IPs and PTR records are more accessible than self-hosting and working with a retail ISP. This infrastructure will provide logging, sending, and web hosting for the phishing simulation. Each client will use separate nodes to separate data and distribute resources.
 1. Create an Oracle Cloud Account.
 2. Use identity management to configure logins for user account access to OCI and Networking.
 3. Deploy a Ubuntu 24.04 micro1 OCI instance with amd64.
