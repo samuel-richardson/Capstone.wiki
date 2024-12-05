@@ -15,7 +15,7 @@ The backbone of the phishing simulation is the infrastructure it is built on. Or
 11. Write connection logs and submission information the SQL db.
 
 ### Further details on postfix SMTPS
-SMTPS is used because most VPS providers block outbound port 25 at the ISP level while still allowing 465 and 587 for tls and starttls implementations. A PTR record is also required by can be requested and is used by many email providers such as google for verifying emails. Otherwise they will be dropped.
+SMTPS is used because most VPS providers block outbound port 25 at the ISP level while still allowing 465 and 587 for tls and starttls implementations. A PTR record is also required but can be requested. Many email providers, such as Google, use it to verify emails. Otherwise, they will be dropped.
 1. Obtain a domain name similar to clients.
 2. Configure dns records for an email server on the domain.
 3. Configure postfix smtps server, which only accepts smtps requests from local networks.
