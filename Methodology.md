@@ -28,7 +28,7 @@ The SQL database will serve as a logging and storage solution for data collected
 2. Create DBs and tables for recording logs.
 3. Implement DB insertion into web components.
 4. Test web components with simulated data.
-5. User the data stored in the DB for analytics to aid training.
+5. Use the data stored in the DB for analytics to aid training.
 
 ## Meet with clients to discuss deliverables and environment.
 1. Establish objectives and client expectations
