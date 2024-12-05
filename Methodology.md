@@ -39,7 +39,9 @@ Information about the client and the tools they use will be acquired primarily f
 1. Gather information on the clients and employees from OSINT, such as investigating LinkedIn and other forms of social media.
 2. Supplement open-source information with other details from clients.
 3. Use Gophish and custom tools to template emails.
-4. Use AI to generate target emails.
+4. Use AI to generate target emails. Below is an example chatgpt gave us, as a trial run.
+![image](https://github.com/user-attachments/assets/70cb3953-654d-44c2-a6b8-0997066bd46a)
+
 
 ## Conduct phishing simulations
 1. When the infrastructure is done, employee emails have been retrieved, OSINT has been completed and the emails have been crafted, we will launch the simulated phishing attacks.
