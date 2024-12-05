@@ -10,8 +10,9 @@ The backbone of the phishing simulation is the infrastructure it is built on. Or
 6. Download and configure gophish to run as a systemd process on the Ubuntu machine.
 7. Setup a postfix SMTPS email server.
 8. Create Python and bash scripts to send templated and AI-generated emails.
-9. Use gophish and other web hosting such as php to run phishing websites and collect data in a SQL DB.
-10. Write connection logs and submission information the SQL db.
+9. Install Mariadb and create databases for each client.
+10. Use go phish (configured for MySQL) and another web hosting with php to run phishing websites and collect data in a SQL DB.
+11. Write connection logs and submission information the SQL db.
 
 ### Further details on postfix SMTPS
 Here, more details on configuring the SMTPS server will be provided. SMTPS is used because most VPS providers block outbound port 25 at the ISP level while still allowing 465 and 587 for tls and starttls implementations. A PTR record is also required by can be requested and is used by many email providers such as google for verifying emails. Otherwise they will be dropped.
