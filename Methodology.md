@@ -22,7 +22,7 @@ SMTPS is used because most VPS providers block outbound port 25 at the ISP level
 4. Request PTR records for IP and DNS from Oracle Cloud for verification.
 5. Test email sending with a custom SMTPS server.
 
-### Further details on SQL db.
+### Further details on SQL DB.
 The SQL database will serve as a logging and storage solution for data collected from phishing websites and can then be used to create analytics from the data.
 1. Install mariadb SQL
 2. Create DBs and tables for recording logs.
