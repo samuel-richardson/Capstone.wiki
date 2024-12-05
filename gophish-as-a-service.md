@@ -25,3 +25,9 @@ ACCEPT     tcp  --  anywhere             anywhere             tcp dpt:http
 ACCEPT     tcp  --  anywhere             anywhere             tcp dpt:https
 REJECT     all  --  anywhere             anywhere             reject-with icmp-host-prohibited
 ```
+# Accesing 
+Access gophish admin pannel via ssh tunnel `ssh -N -L 0.0.0.0:8443:127.0.0.1:3333 ubuntu@129.80.111.106 -I phisher.pem`
+
+# SMTP Sending Profile
+The screenshot below shows the configuration of a sending profile; however, the SMTP service being used detected the use of go phish, so using the service through go phish or changing to a self-hosted SMTP server will need to be done. 
+![image](https://github.com/user-attachments/assets/08d1522f-111b-49fa-9dd9-f73775d44921)
