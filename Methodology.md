@@ -23,6 +23,7 @@ Here, more details on configuring the SMTPS server will be provided. SMTPS is us
 5. Test email sending with a custom SMTPS server.
 
 ### Further details on SQL db.
+The SQL database will serve as a logging and storage solution for data collected from phishing websites and can then be used to create analytics from the data.
 1. Install mariadb SQL
 2. Create DBs and tables for recording logs.
 3. Implement DB insertion into web components.
