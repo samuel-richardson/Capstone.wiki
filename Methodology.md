@@ -46,8 +46,8 @@ Information about the client and the tools they use will be acquired primarily f
 2. Monitor and capture user interactions, such as clicks and responses to links within the phishing emails, but to make it clear we are not collecting sensitive information like login credentials. Our aim is purely to understand how people respond to phishing attempts. We are also not releasing names of those who clicked the email to prevent embarrassment and any other negative emotion.
 
 ## Analyze data gathered from simulations to formulate training material and recommendations.
-1. Effectively categorize AI vs hand-crafted emails and the success rates of input. 
+1. Effectively categorize AI vs hand-crafted emails and the success rates of input. This will include what the actual email sent out was, whether it be a login attempt, account locked, or some other form of the templates in the documentation. 
 2. We will be taking the data we collected and turn them into graphs and other visuals for our clients to digest the information easily. We are looking to do a video explaining email headers and what to look for when analyzing suspicious emails. We are aiming to make these very engaging videos to make sure they grasp the information. We are going to make recommendations based off of our results and the client's environment. 
 
 ## Meet with the client to present training materials and recommendations.
-1. After our simulation and when data collection has stopped, we will reach out to the client and schedule a follow up meeting to present our findings along with the training we create. 
+1. After our simulation and when data collection has stopped, we will reach out to the client and schedule a follow up meeting to present our findings, identify vulnerable areas, and offer a security training tailored to the company that is engaging. 
