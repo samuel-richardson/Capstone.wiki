@@ -31,8 +31,8 @@ The SQL database will serve as a logging and storage solution for data collected
 5. Use the data stored in the DB for analytics to aid training.
 
 ## Reached out and met with clients to discuss deliverables and environment.
-1. Established objectives and client expectations
-2. Gathered information regarding client's environment and security posture
+1. Established objectives and client expectations, which each hold similar values: improving security posture and finding an interest in receiving additional resources like training. 
+2. Gathered information regarding client's environment and security posture. Information gathered includes the size of the company, employee names, platforms and tools used, and rough understand of company's understanding of security awareness. 
 
 ## Craft phishing materials based on information gathered from clients and other sources
 Information about the client and the tools they use will be acquired primarily from public resources, along with any critical information supplemented by the client.
