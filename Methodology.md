@@ -19,8 +19,15 @@ Here, more details on configuring the SMTPS server will be provided. SMTPS is us
 1. Obtain a domain name similar to clients.
 2. Configure dns records for an email server on the domain.
 3. Configure postfix smtps server, which only accepts smtps requests from local networks.
-4. Request PTR record for IP and DNS from Oracle Cloud for verification.
-5. Test email sending with custom SMTPS server.
+4. Request PTR records for IP and DNS from Oracle Cloud for verification.
+5. Test email sending with a custom SMTPS server.
+
+### Further details on SQL db.
+1. Install mariadb SQL
+2. Create DBs and tables for recording logs.
+3. Implement DB insertion into web components.
+4. Test web components with simulated data.
+5. User the data stored in the DB for analytics to aid training.
 
 ## Meet with clients to discuss deliverables and environment.
 1. Establish objectives and client expectations
