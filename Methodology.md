@@ -11,7 +11,7 @@ The backbone of the phishing simulation is the infrastructure it is built on. Or
 7. Setup a postfix SMTPS email server.
 8. Create Python and bash scripts to send templated and AI-generated emails.
 9. Install Mariadb and create databases for each client.
-10. Use go phish (configured for MySQL) and another web hosting with php to run phishing websites and collect data in a SQL DB. This data does not include any personally identifiable information or other sensitive data, such as passwords.
+10. Use gophish (configured for MySQL) and another web hosting with php to run phishing websites and collect data in a SQL DB. This data does not include any personally identifiable information or other sensitive data, such as passwords. Running [[gophish as a service]].
 11. Write connection logs and submission information the SQL db.
 
 ### Further details on postfix SMTPS
