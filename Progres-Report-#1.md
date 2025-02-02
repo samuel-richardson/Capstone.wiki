@@ -1,7 +1,6 @@
 # Progress Report #1
 
 ## Email Spoofing and Escaping Spam
-### Sending emails.
 In order to spoof emails, we needed to acquire both an SMTP server to really our messages as well as a domain. The ownage of the domain allows us to configure both dkim and spf so that we can send emails to Microsoft and Google inboxes. In addition to the use of our own SMTP server, which allows us to authenticate with and send emails as credentials of our choice.
 
 Using Oracle's built-in email server for OCI clients, we configured both spf and dkim as well as created authorized senders. We are using the Oracles solution since it is both free and provides easy management of dkim keys. The content of authorized senders is sensitive, so it will not be shown; however, it contains the spoofed emails and their addresses. The screenshot below shows the Email setup.
