@@ -15,5 +15,14 @@ With this infrastructure being built, we are now able to send emails using this 
 A similar result happens when sending as sam@limerock.xyz but spoofing the from header to be sam@limerock.com.
 ![image](https://github.com/user-attachments/assets/7042993d-873a-46f1-8cb6-80cfaef143ef)
 
-Although sending emails this way makes them look very real, they are still sent to spam and may be overlooked, or the Google warning will raise suspicion. Since a spoofed email will always fail dmarc and dkim, using our look-alike domain may help us stay out of spam, but by passing these checks by ensuring we have all checks for email validity spf, dkim, and dmarc, these emails will stay in the inbox for example, below shows sending an email as sam@limerock.xyz showing up in the inbox. 
+Although sending emails this way makes them look very real, they are still sent to spam and may be overlooked, or the Google warning will raise suspicion. Since a spoofed email will always fail dmarc and dkim, using our look-alike domain may help us stay out of spam, but by passing these checks by ensuring we have all checks for email validity spf, dkim, and dmarc. Despite these additions, all emails sent to .xyz TLDs will be sent to spam by Google and Microsoft despite passing all checks, as shown below.
+![image](https://github.com/user-attachments/assets/50a04bcb-4baf-4f23-8d38-886c356e4ab1)
+![image](https://github.com/user-attachments/assets/8763f7f2-7d8c-40f5-bd1f-658e1aa1be0b)
+
+It may be possible to find a way out of the spam folder; however, for the time being, we have not been able to do this.
+
+To facilitate the sending of emails, a script was created to send emails based on a template and specific information. This outlines the framework for the mass sending of emails to clients based on templates. The script, while currently in testing, takes in names, emails, and spoofing information and sends an email based on an HTML template with requisite details for the individual added in. The output of the script below shows the raw text of the sent email, and all the above emails were sent using this script.
+![image](https://github.com/user-attachments/assets/6288ce6d-97f6-48c2-9a0f-6da5a02f92ec)
+
+
 
