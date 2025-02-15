@@ -16,3 +16,7 @@ Using containers and docker-compose will also allow for easy development of the 
 
 
 # Email Testing
+
+Previous testing of sending phishing emails resulted in them populating in the spam folder. Standard Google warning will appear and notify the user that the email is sent from an external domain. The external domain alert, however is a small notification beside the emails subject. Alongside that notification, a larger warning will be presented if a name inside the email contains a name similar to one inside the organization, but the address does not belong to the domain or Gmail couldn't verify it came from the sender address. 
+
+![image](https://github.com/user-attachments/assets/09ee921c-3b43-491c-b5bf-dfc92105fc02)
