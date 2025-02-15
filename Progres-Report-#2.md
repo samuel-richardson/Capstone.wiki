@@ -8,8 +8,7 @@ In addition to updating the mailer module, I also began database design and impl
 
 ![image](https://github.com/user-attachments/assets/3db726b1-6382-483a-a880-d4b49d3d59b7)
 
-With this, the database and its related functions are working and can now be rolled into the program for sending emails. For testing purposes and further development, the MariaDB MYSQL server was created in a docker-compose container. The compose file can be found [here](https://github.com/samuel-richardson/Capstone/blob/main/docker/mariadb-docker-compose.yml).  
-Testing locally and running the container in Podman are shown below.
+With this, the database and its related functions are working and can now be rolled into the program for sending emails. For testing purposes and further development, the MariaDB MYSQL server was created in a docker-compose container. The compose file can be found [here](https://github.com/samuel-richardson/Capstone/blob/main/docker/mariadb-docker-compose.yml). Testing locally and running the container in Podman are shown below.
 
 ![image](https://github.com/user-attachments/assets/235ac50a-8ea6-4d91-a5e3-46eb6bd29794)
 
