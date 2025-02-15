@@ -13,3 +13,6 @@ With this, the database and its related functions are working and can now be rol
 ![image](https://github.com/user-attachments/assets/235ac50a-8ea6-4d91-a5e3-46eb6bd29794)
 
 Using containers and docker-compose will also allow for easy development of the Python server in the future. This is all set up and ready to go, meaning progress can now start on the user-facing side of interacting with sending emails.
+
+
+# Email Testing
