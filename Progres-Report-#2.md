@@ -1,0 +1,16 @@
+# Backend Server for Sending Emails and Managing the Campaign
+
+I updated the mailer.py to function using functions instead of being a script on its own. This allows for later integration into the server component. To continue testing of email spoofing while working on the server, I created a small sender script for the time being shown below.
+
+![image](https://github.com/user-attachments/assets/baf48531-f037-4571-9073-4f8eb619c4fd)
+
+In addition to updating the mailer module, I also began database design and implementation. The database will be used to manage the sending of emails in bulk in an organized manner. The database has four tables so far. One for storing the campaigns being run, this allows for us to organize our other data and more easily send bulk with multiple clients. One is storing target information; this is how we know who to send emails to and what information to include. Another is for storing sender information; this allows us to send emails based on a configured sender, for example, specifying the email message, any spoofed information, and or mail servers. In addition to the [database here](https://github.com/samuel-richardson/Capstone/blob/main/mailer/database.py) I also created a Python script to test the database's functionality and the functions of the database program. This test can be found [here](https://github.com/samuel-richardson/Capstone/blob/main/mailer/dbtest.py). Running the test currently has the following output showing the functionality of the database and database functions.
+
+![image](https://github.com/user-attachments/assets/3db726b1-6382-483a-a880-d4b49d3d59b7)
+
+With this, the database and its related functions are working and can now be rolled into the program for sending emails. For testing purposes and further development, the MariaDB MYSQL server was created in a docker-compose container. The compose file can be found [here](https://github.com/samuel-richardson/Capstone/blob/main/docker/mariadb-docker-compose.yml).  
+Testing locally and running the container in Podman are shown below.
+
+![image](https://github.com/user-attachments/assets/235ac50a-8ea6-4d91-a5e3-46eb6bd29794)
+
+Using containers and docker-compose will also allow for easy development of the Python server in the future. This is all set up and ready to go, meaning progress can now start on the user-facing side of interacting with sending emails.
