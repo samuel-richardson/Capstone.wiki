@@ -22,3 +22,5 @@ Previous testing of sending phishing emails resulted in them populating in the s
 ![image](https://github.com/user-attachments/assets/09ee921c-3b43-491c-b5bf-dfc92105fc02)
 
 We were able to have emails populate in the normal inbox. To do this, the SENDERNAME was changed to a non-existent user in the domain. The only warning was the same external box next to the emails subject. This was tested with our "generator-vt.com" and "limerock.xyz" domains. Both domains were accepted into the inbox, ".xyz" was not flagged as suspicious.
+
+![image](https://github.com/user-attachments/assets/acf840ae-86fe-4bac-a6cf-c333a1ad352a)
