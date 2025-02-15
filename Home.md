@@ -15,3 +15,6 @@ Sam Richardson, Brandon Duffy, Fatima Omerovic
 * [[Progress Report 4]]
 ### Practical
 * [[Progres Report #1]]
+* [[Progres Report #2]]
+* [[Progres Report #3]]
+* [[Progres Report #4]]
