@@ -27,3 +27,4 @@ We were able to have emails populate in the normal inbox. To do this, the SENDER
 
 It is unlikely to spoof the domain name due to clients DMARC protection. We would need access to each clients '.com' DNS settings. When changing the sender name, SPF, DKIM, DMARC all pass. When attempting to spoof the domain, only SPF passes.
 
+Workarounds we thought about would be using "Friendly-From" with a Return Path, but that still requires access to the main domain.
