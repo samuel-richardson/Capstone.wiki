@@ -25,4 +25,5 @@ We were able to have emails populate in the normal inbox. To do this, the SENDER
 
 ![image](https://github.com/user-attachments/assets/acf840ae-86fe-4bac-a6cf-c333a1ad352a)
 
-It is unlikely to spoof the domain name due to clients DMARC protection. If spoofed 
+It is unlikely to spoof the domain name due to clients DMARC protection. We would need access to each clients '.com' DNS settings. When changing the sender name, SPF, DKIM, DMARC all pass. When attempting to spoof the domain, only SPF passes.
+
