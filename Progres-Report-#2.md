@@ -28,3 +28,17 @@ We were able to have emails populate in the normal inbox. To do this, the SENDER
 It is unlikely to spoof the domain name due to clients DMARC protection. We would need access to each clients '.com' DNS settings. When changing the sender name, SPF, DKIM, DMARC all pass. When attempting to spoof the domain, only SPF passes.
 
 Workarounds we thought about would be using "Friendly-From" with a Return Path, but that still requires access to the main domain.
+
+# NGINX
+
+I set up an Nginx web server and installed PHP, as we want to use PHP for our websites instead of plain HTML. I completed this for both domains, limerock.xyz and generator-vt.com.
+
+![image](https://github.com/user-attachments/assets/928a901a-6ac7-470a-bcbb-d9e68d33a9a2)
+![image](https://github.com/user-attachments/assets/c6170921-12f9-4a88-8249-393ffb28ad08)
+
+Additionally, I configured a robots.txt file for each domain to disallow web crawlers from indexing the content. This is done to prevent search engines from crawling and indexing the site.
+
+![image](https://github.com/user-attachments/assets/514a4bfb-347c-423c-8ceb-133088197937)
+![image](https://github.com/user-attachments/assets/fdd2f72c-fecf-4a58-a785-5ff2290260f3)
+
+I also attempted to implement ModSecurity for added security, but encountered some issues during the setup. I plan to explore solutions and will work on resolving the issue moving forward.
