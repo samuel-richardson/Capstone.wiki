@@ -11,3 +11,7 @@ Created a login page for Generator. This was created before we received the corr
 
 ![image](https://github.com/user-attachments/assets/a56db9cd-6148-482b-9223-379b46296b7b)
 
+Currently facing a warning on one client, likely due to email delivery sending from "xyz@generator-vt.com" while the sender service is provided from Oracle. 
+
+![image](https://github.com/user-attachments/assets/1b26c0c3-a004-4301-b57a-800603ae7e79)
+
