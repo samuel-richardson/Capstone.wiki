@@ -5,4 +5,9 @@ Used Certbot, an open-source tool that helps with obtaining and renewing SSL/TLS
 ![image](https://github.com/user-attachments/assets/615a82de-e273-4892-80ef-60a1852fcd0b)
 
 
-# 
+# Login Page (Will be used to collect analytics, no credentials)
+
+Created a login page for Generator. This was created before we received the correct page to phish this client from. 
+
+![image](https://github.com/user-attachments/assets/a56db9cd-6148-482b-9223-379b46296b7b)
+
