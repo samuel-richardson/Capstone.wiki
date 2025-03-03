@@ -7,9 +7,12 @@ Used Certbot, an open-source tool that helps with obtaining and renewing SSL/TLS
 
 # Login Page (Will be used to collect analytics, no credentials)
 
-Created a login page for Generator. This was created before we received the correct page to phish this client from. 
+Created a login page for Generator. This was created before we received the correct page to phish this client from, and later found to be only used by network administrators. 
 
 ![image](https://github.com/user-attachments/assets/a56db9cd-6148-482b-9223-379b46296b7b)
+
+Using Generator's Forum page, where users 
+
 
 Currently facing a warning on one client, likely due to email delivery sending from "xyz@generator-vt.com" while the sender service is provided from Oracle. 
 
