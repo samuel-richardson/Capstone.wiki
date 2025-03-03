@@ -11,7 +11,12 @@ Created a login page for Generator. This was created before we received the corr
 
 ![image](https://github.com/user-attachments/assets/a56db9cd-6148-482b-9223-379b46296b7b)
 
-Using Generator's Forum page, where users 
+Using Generator's Forum page, where users will sign in, we created a page to look similar. Upon clicking the box to log in, users are redirected to the clients main domain page. 
+
+
+![image](https://github.com/user-attachments/assets/57856ca0-e43c-4f94-a017-b2618b35daed)
+
+
 
 
 Currently facing a warning on one client, likely due to email delivery sending from "xyz@generator-vt.com" while the sender service is provided from Oracle. 
