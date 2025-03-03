@@ -22,4 +22,6 @@ Using Generator's Forum page, where users will sign in, we created a page to loo
 Currently facing a warning on one client, likely due to email delivery sending from "xyz@generator-vt.com" while the sender service is provided from Oracle. 
 
 ![image](https://github.com/user-attachments/assets/1b26c0c3-a004-4301-b57a-800603ae7e79)
-
+# Backend Email Sending
+We made some additions and improvements to the framework for sending our phishing emails. This included adding functionality for adding sender profiles as well as targets using CSV files. Additionally, we added the functionality of storing the SMTP servers configuration within the database. Additionally, we changed to using uuids for sent emails, which will allow them to be used in the URL of the generated emails for data collection. These updates were made to the backend and can be seen [here](https://github.com/samuel-richardson/Capstone/blob/main/mailer/database.py).
+Experimented with a flask web server to connect with this backend for sending emails. Allthough the test were successfully in the interest of time a web app is too complex for our needs. The GitHub repository contains a web branch, should this become an option again. Located [here](https://github.com/samuel-richardson/Capstone/tree/web). In place, a command-line implementation will be completed.
