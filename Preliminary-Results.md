@@ -8,8 +8,8 @@
 ## 2. Data Collection & Methodology  
 
 
-- **Data Sources:** 
-- **Analysis Techniques:** 
+- **Data Sources:** Configured an NGINX web server to host phishing campaign websites. Created PHP and HTML pages designed to mimic legitimate sites. Embedded data capture mechanisms to log user input for analysis.
+- **Analysis Techniques:** User Interaction Logs: Capturing time of access, IP addresses, and browser information. Logging credentials and other entered data for security analysis. Monitoring email opens and link clicks for engagement metrics. 
 - **Limitations:** 
 
 ## 3. Key Findings  
