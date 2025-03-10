@@ -1,9 +1,8 @@
 # Preliminary Results
 
 ## 1. Overview  
-*
-*
-*
+* In this phase of our project, we successfully deployed an NGINX server to host our phishing campaign websites. We implemented SSL encryption to establish secure connections, enhancing the legitimacy of our hosted pages. Additionally, we designed and developed PHP and HTML pages tailored for the campaign, ensuring seamless interaction with targets while capturing relevant data.
+
 
 
 ## 2. Data Collection & Methodology  
