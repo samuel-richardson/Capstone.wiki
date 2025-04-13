@@ -12,7 +12,7 @@ Phishing emails were sent to client with a collection period of 1.5 weeks.
 
 Notably, both clients stopped clicking on the emails within 36 hours of them being sent. This is likely a result of employees spreading the word to others about the phishing emails. One of our clients had messaged us stating that fact. 
 
-![image](https://github.com/user-attachments/assets/3795b217-b0f9-4a2e-b193-d8509a6e1d97)
+![image](https://github.com/user-attachments/assets/f8c842fa-a7c3-4d10-b85f-8d6a2f5a3129)
 
 
 # Results in spreadsheet form
