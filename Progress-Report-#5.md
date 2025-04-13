@@ -8,7 +8,9 @@ Created email templates tailored to each client. We used AI (ChatGPT) to assist 
 
 # Emails sent to clients on 4/3/25
 Using CSVs of data collected on the targets of our emails and our email templates, campaigns were created and used to send emails to the clients.
+
 ![image](https://github.com/user-attachments/assets/aaf0e173-d4ab-48ee-8555-71eafcbddfe8)
+
 Even though the information is all publically available, we won't show the clients employee information here. However, it was all collected via primarily linked, which enabled us to template the recipient's information as well as the senders' information in the emails.
 
 Phishing emails were sent to client with a collection period of 1.5 weeks.
@@ -17,7 +19,7 @@ Overall, the results were higher than expected and are shown below. Some informa
 ![image](https://github.com/user-attachments/assets/ccb7868c-6807-4849-b3d5-b43d15e2db51)
 
 
-Notably, both clients stopped clicking on the emails within 36 hours of them being sent. This is likely a result of employees spreading the word to others about the phishing emails. One of our clients had messaged us stating that fact. 
+Notably, both clients stopped clicking on the emails within 36 hours of them being sent. This is likely a result of employees spreading the word about the phishing emails to others. One of our clients had messaged us stating that fact. 
 
 ![image](https://github.com/user-attachments/assets/db0bc3ac-4427-45c7-a50f-b49b310f5acd)
 
