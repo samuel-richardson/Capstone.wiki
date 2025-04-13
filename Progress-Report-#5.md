@@ -1,4 +1,7 @@
 # Finished created email templates
+
+Created email templates tailored to each client. We used AI (ChatGPT) to assist with making the emails look more realistic and less aggressive. 
+
 ![image](https://github.com/user-attachments/assets/60c8c8e6-4b4d-47f9-af44-b548c19e2f07)
 ![image](https://github.com/user-attachments/assets/42909c85-2927-49c1-a9e3-e9cb4eefc323)
 ![image](https://github.com/user-attachments/assets/c390b253-83e9-4b69-a22d-36a331f5aff5)
