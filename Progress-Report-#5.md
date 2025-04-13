@@ -24,5 +24,6 @@ Notably, both clients stopped clicking on the emails within 36 hours of them bei
 
 # Results in spreadsheet form
 
+Using Python with MySQL unions, we selected the data that was exported from the tables and output into CSVs for analysis and charting within Google Sheets.
 We will be transforming these and more results into visuals and a report for client digestibility. 
 ![finished](https://github.com/user-attachments/assets/aaa183ab-9fb0-48e7-ae9e-00ea0a711fe7)
