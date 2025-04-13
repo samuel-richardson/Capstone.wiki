@@ -10,6 +10,11 @@ Created email templates tailored to each client. We used AI (ChatGPT) to assist 
 
 Phishing emails were sent to client with a collection period of 1.5 weeks. 
 
+Notably, both clients stopped clicking on the emails within 36 hours of them being sent. This is likely a result of employees spreading the word to others about the phishing emails. One of our clients had messaged us stating that fact. 
+
+![image](https://github.com/user-attachments/assets/3795b217-b0f9-4a2e-b193-d8509a6e1d97)
+
+
 # Results in spreadsheet form
 
 We will be transforming these and more results into visuals and a report for client digestibility. 
